@@ -1,0 +1,1 @@
+{"dependencies":{"@asentum/sdk":"^0.3.3"},"description":"AI-assisted Asentum testnet dashboard","name":"agent-desk","private":true,"scripts":{"check":"node --check src/fast-confirmation.mjs && node --check src/read-counter.mjs","read-counter":"node src/read-counter.mjs"},"type":"module","version":"0.1.0"}
